@@ -1,0 +1,3405 @@
+{
+  "schemaVersion": "1.0.0",
+  "titleDe": "TMSnat 2027 & AdH/ZEQ-Auswahlsatzungen aller 38 staatlichen Medizin-Fakultäten in Deutschland",
+  "publishedDate": "2026-11-28",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "doi": "10.5281/zenodo.24613730",
+  "doiUrl": "https://doi.org/10.5281/zenodo.24613730",
+  "zenodoRecordUrl": "https://zenodo.org/record/24613730",
+  "huggingFaceDatasetUrl": "https://huggingface.co/datasets/Doppler7887/tmsnat-2027-hochschul-datensatz",
+  "githubRepositoryUrl": "https://github.com/Trippyshetty/tmsnat-2027-hochschul-datensatz",
+  "canonicalDatasetUrl": "https://zukoai.de/datensatz",
+  "interactiveExplorerUrl": "https://zukoai.de/adh-rechner",
+  "embedWidgetDocsUrl": "https://zukoai.de/widget",
+  "creator": {
+    "name": "Shashank Narayan Shetty",
+    "affiliation": "ZukoAI (https://zukoai.de)",
+    "contactUrl": "https://zukoai.de/kontakt"
+  },
+  "methodologySummaryDe": "Quellenbasierter Open-Data-Datensatz zum Übergang vom bisherigen TMS und HAM-Nat auf den geplanten gemeinsamen Studieneignungstest TMSnat (ab Mai 2027) an allen 38 staatlichen medizinischen Fakultäten in Deutschland. Trennt strikt zwischen beschlossenen bzw. angekündigten 2027/28-Regelungen (Gruppe A) und verifizierten Hochschulstart-Tabellen des WiSe 2026/27 mit noch ausstehender neuer Fakultätssatzung (Gruppe B). Ohne künstliche NC- oder Grenzrang-Prognosen.",
+  "facultyCount": 38,
+  "groupACount": 7,
+  "groupBCount": 31,
+  "faculties": [
+    {
+      "slug": "freiburg",
+      "shortName": "Uni Freiburg",
+      "fullName": "Albert-Ludwigs-Universität Freiburg (Medizinische Fakultät)",
+      "city": "Freiburg im Breisgau",
+      "bundesland": "Baden-Württemberg",
+      "group2027": "A",
+      "statusBadgeDe": "Satzung ab WS 2027/28 beschlossen",
+      "basisLabelDe": "Änderungssatzung vom 06.11.2026 + Infoblatt / Hochschulstart",
+      "specialNoteDe": "Im Übergang zählen TMS und TMSnat wahlweise (besseres Ergebnis); ab WS 2028/29 soll nur der TMSnat zählen.",
+      "adhMaxHzbPoints": 41,
+      "adhMaxWrittenTestPoints": 43,
+      "zeqMaxWrittenTestPoints": 60,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 41,
+          "testMax": 43,
+          "testKind": "TMS",
+          "ausbildung": 10,
+          "berufstaetigkeit": 2,
+          "dienst": 2,
+          "preis": 2
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 60,
+          "testKind": "TMS",
+          "ausbildung": 24,
+          "berufstaetigkeit": 10,
+          "dienst": 4,
+          "preis": 2,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://intranet.uni-freiburg.de/public/downloads/amtlbek/ab-2026-51.pdf",
+      "primarySources": [
+        {
+          "id": "uni-freiburg-satzung-2026",
+          "title": "Universität Freiburg – Amtliche Bekanntmachung 2026/51 vom 06.11.2026",
+          "url": "https://intranet.uni-freiburg.de/public/downloads/amtlbek/ab-2026-51.pdf",
+          "quoteDe": "wird nur das Ergebnis des mit dem besseren Ergebnis abgeschlossenen fachspezifischen Studieneignungstests berücksichtigt."
+        },
+        {
+          "id": "uni-freiburg-infoblatt-punkte",
+          "title": "Medizinische Fakultät Freiburg – Informationsblatt Auswahlverfahren (Stand 03.11.2025, WS 2026/27)",
+          "url": "https://uni-freiburg.de/med/wp-content/uploads/sites/9/StuDek-HM-1-Informationsblatt-Auswahlverfahren-Studierende-1.pdf",
+          "quoteDe": "Ergebnis des Tests für Medizinische Studiengänge (TMS) 43 Berufsausbildung 10"
+        },
+        {
+          "id": "hs-zeq-ws2627-legacy-freiburg",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Freiburg ZEQ-1 100% max. 60 Punkte TMS + 24 Punkte + 10 Punkte + 4 Punkte + 2 Punkte 100"
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/freiburg",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=freiburg",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=freiburg"
+    },
+    {
+      "slug": "heidelberg",
+      "shortName": "Uni Heidelberg",
+      "fullName": "Universität Heidelberg (Medizinische Fakultät Heidelberg)",
+      "city": "Heidelberg",
+      "bundesland": "Baden-Württemberg",
+      "group2027": "A",
+      "statusBadgeDe": "Satzung ab WS 2027/28 beschlossen",
+      "basisLabelDe": "Heidelberger Auswahlsatzung vom 03.02.2026 (WS 2027/28)",
+      "specialNoteDe": "ZEQ-1 (50 Prozent) vergibt bis zu 100 Punkte für das IKM-Verfahren; Tabelle zeigt ZEQ-2 (Testquote).",
+      "adhMaxHzbPoints": 46,
+      "adhMaxWrittenTestPoints": 44,
+      "zeqMaxWrittenTestPoints": 90,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 46,
+          "testMax": 44,
+          "testKind": "TMS",
+          "ausbildung": 4,
+          "berufstaetigkeit": 2,
+          "dienst": 2,
+          "preis": 2
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-2",
+          "sharePercent": 50,
+          "testMax": 90,
+          "testKind": "TMS",
+          "ausbildung": 4,
+          "berufstaetigkeit": 2,
+          "dienst": 2,
+          "preis": 2,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://backend.uni-heidelberg.de/de/dokumente/mitteilungsblatt-nr-052026-vom-23022026/download",
+      "primarySources": [
+        {
+          "id": "uni-heidelberg-adh-2027",
+          "title": "Universität Heidelberg – Mitteilungsblatt Nr. 05/2026 (Auswahlsatzung § 7 Abs. 6)",
+          "url": "https://backend.uni-heidelberg.de/de/dokumente/mitteilungsblatt-nr-052026-vom-23022026/download",
+          "quoteDe": "max. 46 Rangpunkte für die Hochschulzugangsberechtigung (Gewichtung: 46) b) max. 44 Rangpunkte für den TMSnat (Gewichtung: 44)"
+        },
+        {
+          "id": "uni-heidelberg-zeq-2027",
+          "title": "Universität Heidelberg – Mitteilungsblatt Nr. 05/2026 (Auswahlsatzung § 7 Abs. 3-5)",
+          "url": "https://backend.uni-heidelberg.de/de/dokumente/mitteilungsblatt-nr-052026-vom-23022026/download",
+          "quoteDe": "Ranglistenbildung in der ZEQ-2 ab dem Vergabeverfahren WS 2028/29 (Med-HD) und ZEQ (Med-MA und Zahn-HD): a) max. 90 Rangpunkte für den TMSnat"
+        },
+        {
+          "id": "hd-adh-nur-tmsnat-2027",
+          "title": "Universität Heidelberg – Mitteilungsblatt Nr. 05/2026 (TMSnat-Durchführungssatzung vom 03.02.2026)",
+          "url": "https://backend.uni-heidelberg.de/de/dokumente/mitteilungsblatt-nr-052026-vom-23022026/download",
+          "quoteDe": "Für die Bildung der Rangliste im Rahmen des AdH (Med-HD, Med-MA und Zahn-HD) sind ab dem Vergabeverfahren WS 2027/28 nachfolgende Kriterien zu berücksichtigen:"
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/heidelberg",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=heidelberg",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=heidelberg"
+    },
+    {
+      "slug": "heidelberg-mannheim",
+      "shortName": "Uni Heidelberg in Mannheim",
+      "fullName": "Uni Heidelberg in Mannheim",
+      "city": "Mannheim",
+      "bundesland": "Baden-Württemberg",
+      "group2027": "A",
+      "statusBadgeDe": "Satzung ab WS 2027/28 beschlossen",
+      "basisLabelDe": "Heidelberger Auswahlsatzung vom 03.02.2026 (Med-MA)",
+      "specialNoteDe": "Im AdH ab WS 2027/28 nur TMSnat; in der ZEQ ab WS 2028/29 TMSnat.",
+      "adhMaxHzbPoints": 46,
+      "adhMaxWrittenTestPoints": 44,
+      "zeqMaxWrittenTestPoints": 90,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 46,
+          "testMax": 44,
+          "testKind": "TMS",
+          "ausbildung": 4,
+          "berufstaetigkeit": 2,
+          "dienst": 2,
+          "preis": 2
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 90,
+          "testKind": "TMS",
+          "ausbildung": 4,
+          "berufstaetigkeit": 2,
+          "dienst": 2,
+          "preis": 2,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-heidelberg-mannheim",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Heidelberg-Mannheim AdH-1 100% max. 46 Punkte max. 44 Punkte TMS + 4 Punkte + 2 Punkte + 2 Punkte + 2 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-heidelberg-mannheim",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Heidelberg-Mannheim ZEQ-1 100% max. 90 Punkte TMS + 4 Punkte + 2 Punkte + 2 Punkte + 2 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        },
+        {
+          "id": "hd-adh-nur-tmsnat-2027",
+          "title": "Universität Heidelberg – Mitteilungsblatt Nr. 05/2026 (TMSnat-Durchführungssatzung vom 03.02.2026)",
+          "url": "https://backend.uni-heidelberg.de/de/dokumente/mitteilungsblatt-nr-052026-vom-23022026/download",
+          "quoteDe": "Für die Bildung der Rangliste im Rahmen des AdH (Med-HD, Med-MA und Zahn-HD) sind ab dem Vergabeverfahren WS 2027/28 nachfolgende Kriterien zu berücksichtigen:"
+        },
+        {
+          "id": "uni-heidelberg-adh-2027",
+          "title": "Universität Heidelberg – Mitteilungsblatt Nr. 05/2026 (Auswahlsatzung § 7 Abs. 6)",
+          "url": "https://backend.uni-heidelberg.de/de/dokumente/mitteilungsblatt-nr-052026-vom-23022026/download",
+          "quoteDe": "max. 46 Rangpunkte für die Hochschulzugangsberechtigung (Gewichtung: 46) b) max. 44 Rangpunkte für den TMSnat (Gewichtung: 44)"
+        },
+        {
+          "id": "uni-heidelberg-zeq-2027",
+          "title": "Universität Heidelberg – Mitteilungsblatt Nr. 05/2026 (Auswahlsatzung § 7 Abs. 3-5)",
+          "url": "https://backend.uni-heidelberg.de/de/dokumente/mitteilungsblatt-nr-052026-vom-23022026/download",
+          "quoteDe": "Ranglistenbildung in der ZEQ-2 ab dem Vergabeverfahren WS 2028/29 (Med-HD) und ZEQ (Med-MA und Zahn-HD): a) max. 90 Rangpunkte für den TMSnat"
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/heidelberg-mannheim",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=heidelberg-mannheim",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=heidelberg-mannheim"
+    },
+    {
+      "slug": "tuebingen",
+      "shortName": "Uni Tübingen",
+      "fullName": "Uni Tübingen",
+      "city": "Tübingen",
+      "bundesland": "Baden-Württemberg",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 44,
+      "adhMaxWrittenTestPoints": 43,
+      "zeqMaxWrittenTestPoints": 70,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 44,
+          "testMax": 43,
+          "testKind": "TMS",
+          "ausbildung": 7,
+          "berufstaetigkeit": 0,
+          "dienst": 6,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 70,
+          "testKind": "TMS",
+          "ausbildung": 15,
+          "berufstaetigkeit": 5,
+          "dienst": 10,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-tuebingen",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Tübingen AdH-1 100% max. 44 Punkte max. 43 Punkte TMS + 7 Punkte + 6 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-tuebingen",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Tübingen ZEQ-1 100% max. 70 Punkte TMS + 15 Punkte + 5 Punkte + 10 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/tuebingen",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=tuebingen",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=tuebingen"
+    },
+    {
+      "slug": "ulm",
+      "shortName": "Uni Ulm",
+      "fullName": "Uni Ulm",
+      "city": "Ulm",
+      "bundesland": "Baden-Württemberg",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 46,
+      "adhMaxWrittenTestPoints": 44,
+      "zeqMaxWrittenTestPoints": 90,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 46,
+          "testMax": 44,
+          "testKind": "TMS",
+          "ausbildung": 6,
+          "berufstaetigkeit": 0,
+          "dienst": 2,
+          "preis": 2
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 90,
+          "testKind": "TMS",
+          "ausbildung": 4,
+          "berufstaetigkeit": 2,
+          "dienst": 2,
+          "preis": 2,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-ulm",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Ulm AdH-1 100% max. 46 Punkte max. 44 Punkte TMS + 6 Punkte + 2 Punkte + 2 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-ulm",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Ulm ZEQ-1 100% max. 90 Punkte TMS + 4 Punkte + 2 Punkte + 2 Punkte + 2 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/ulm",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=ulm",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=ulm"
+    },
+    {
+      "slug": "erlangen-nuernberg",
+      "shortName": "FAU Erlangen-Nürnberg",
+      "fullName": "FAU Erlangen-Nürnberg",
+      "city": "Erlangen",
+      "bundesland": "Bayern",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 60,
+      "adhMaxWrittenTestPoints": 35,
+      "zeqMaxWrittenTestPoints": 60,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 60,
+          "testMax": 35,
+          "testKind": "TMS",
+          "ausbildung": 5,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 60,
+          "testKind": "TMS",
+          "ausbildung": 40,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-erlangen-nuernberg",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Erlangen-Nürnberg AdH-1 100% max. 60 Punkte max. 35 Punkte TMS + 5 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-erlangen-nuernberg",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Erlangen-Nürnberg ZEQ-1 100% max. 60 Punkte TMS + 40 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/erlangen-nuernberg",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=erlangen-nuernberg",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=erlangen-nuernberg"
+    },
+    {
+      "slug": "lmu-muenchen",
+      "shortName": "LMU München",
+      "fullName": "LMU München (Ludwig-Maximilians-Universität)",
+      "city": "München",
+      "bundesland": "Bayern",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart WiSe 2026/27 & AdH-Satzung vom 23.05.2022",
+      "specialNoteDe": "Gemeinsame Vorklinik mit der TUM (Verteilung nach Physikum 60 zu 40).",
+      "adhMaxHzbPoints": 51,
+      "adhMaxWrittenTestPoints": 24,
+      "zeqMaxWrittenTestPoints": 60,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 51,
+          "testMax": 24,
+          "testKind": "TMS",
+          "ausbildung": 10,
+          "berufstaetigkeit": 0,
+          "dienst": 8,
+          "preis": 7
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 60,
+          "testKind": "TMS",
+          "ausbildung": 40,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://cms-cdn.lmu.de/media/contenthub/amtliche-veroeffentlichungen/satzungadh20222.pdf",
+      "primarySources": [
+        {
+          "id": "lmu-muenchen-satzung-2022",
+          "title": "LMU München – AdH-Satzung (Stand 23.05.2022, gilt für den bisherigen TMS)",
+          "url": "https://cms-cdn.lmu.de/media/contenthub/amtliche-veroeffentlichungen/satzungadh20222.pdf",
+          "quoteDe": "das Ergebnis der Hochschulzugangsberechtigung zu 51 %, 2. das Ergebnis des TMS zu 24 %,"
+        },
+        {
+          "id": "hs-adh-ws2627-legacy-muenchen",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U München AdH-1 100% max. 51 Punkte max. 24 Punkte TMS + 10 Punkte + 8 Punkte + 7 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-legacy-muenchen",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U München ZEQ-1 100% max. 60 Punkte TMS +40 Punkte 100"
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/lmu-muenchen",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=lmu-muenchen",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=lmu-muenchen"
+    },
+    {
+      "slug": "tum-muenchen",
+      "shortName": "TU München",
+      "fullName": "TU München (TUM School of Medicine and Health)",
+      "city": "München",
+      "bundesland": "Bayern",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Bewerbung „Medizin in München“ (Hochschulstart WiSe 2026/27)",
+      "specialNoteDe": "Gemeinsame Vorklinik mit der LMU; eigenständiges TUM-Studium im klinischen Abschnitt.",
+      "adhMaxHzbPoints": 51,
+      "adhMaxWrittenTestPoints": 24,
+      "zeqMaxWrittenTestPoints": 60,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 51,
+          "testMax": 24,
+          "testKind": "TMS",
+          "ausbildung": 10,
+          "berufstaetigkeit": 0,
+          "dienst": 8,
+          "preis": 7
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 60,
+          "testKind": "TMS",
+          "ausbildung": 40,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.mh.tum.de/mh/studium/humanmedizin/studiengang/auswahlverfahren/",
+      "primarySources": [
+        {
+          "id": "tum-vorklinik-gemeinsam",
+          "title": "TUM School of Medicine and Health – Auswahlverfahren Humanmedizin",
+          "url": "https://www.mh.tum.de/mh/studium/humanmedizin/studiengang/auswahlverfahren/",
+          "quoteDe": "Die TUM School of Medicine and Health und die medizinische Fakultät der LMU bieten die Vorklinik gemeinsam an."
+        },
+        {
+          "id": "hs-adh-ws2627-legacy-muenchen",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U München AdH-1 100% max. 51 Punkte max. 24 Punkte TMS + 10 Punkte + 8 Punkte + 7 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-legacy-muenchen",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U München ZEQ-1 100% max. 60 Punkte TMS +40 Punkte 100"
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/tum-muenchen",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=tum-muenchen",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=tum-muenchen"
+    },
+    {
+      "slug": "augsburg",
+      "shortName": "Uni Augsburg",
+      "fullName": "Uni Augsburg",
+      "city": "Augsburg",
+      "bundesland": "Bayern",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 25,
+      "adhMaxWrittenTestPoints": 100,
+      "zeqMaxWrittenTestPoints": 60,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 15,
+          "hzbMax": 0,
+          "testMax": 100,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 85,
+          "hzbMax": 25,
+          "testMax": 70,
+          "testKind": "TMS",
+          "ausbildung": 3,
+          "berufstaetigkeit": 0,
+          "dienst": 2,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 60,
+          "testKind": "TMS",
+          "ausbildung": 40,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-augsburg",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Augsburg AdH-1 15% max. 100 Punkte TMS 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-augsburg",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Augsburg ZEQ-1 100% max. 60 Punkte TMS + 40 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/augsburg",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=augsburg",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=augsburg"
+    },
+    {
+      "slug": "regensburg",
+      "shortName": "Uni Regensburg",
+      "fullName": "Uni Regensburg",
+      "city": "Regensburg",
+      "bundesland": "Bayern",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 60,
+      "adhMaxWrittenTestPoints": 30,
+      "zeqMaxWrittenTestPoints": 60,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 60,
+          "testMax": 30,
+          "testKind": "TMS",
+          "ausbildung": 5,
+          "berufstaetigkeit": 0,
+          "dienst": 5,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 60,
+          "testKind": "TMS",
+          "ausbildung": 40,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-regensburg",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Regensburg AdH-1 100% max. 60 Punkte max. 30 Punkte TMS + 5 Punkte + 5 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-regensburg",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Regensburg ZEQ-1 100% max. 60 Punkte TMS + 40 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/regensburg",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=regensburg",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=regensburg"
+    },
+    {
+      "slug": "wuerzburg",
+      "shortName": "Uni Würzburg",
+      "fullName": "Uni Würzburg",
+      "city": "Würzburg",
+      "bundesland": "Bayern",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 60,
+      "adhMaxWrittenTestPoints": 30,
+      "zeqMaxWrittenTestPoints": 60,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 60,
+          "testMax": 30,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 5,
+          "preis": 5
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 60,
+          "testKind": "TMS",
+          "ausbildung": 40,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-wuerzburg",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Würzburg AdH-1 100% max. 60 Punkte max. 30 Punkte TMS + 5 Punkte + 5 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-wuerzburg",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Würzburg ZEQ-1 100% max. 60 Punkte TMS + 40 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/wuerzburg",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=wuerzburg",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=wuerzburg"
+    },
+    {
+      "slug": "charite-berlin",
+      "shortName": "Charité Berlin",
+      "fullName": "Charité – Universitätsmedizin Berlin",
+      "city": "Berlin",
+      "bundesland": "Berlin",
+      "group2027": "A",
+      "statusBadgeDe": "Umstellung ab WS 2027/28 angekündigt",
+      "basisLabelDe": "Charité-Bewerbungsseite ab WS 2027/28 (nur noch TMSnat)",
+      "specialNoteDe": "Der bisherige TMS zählt letztmals zum SoSe 2027; aktualisierte Satzungs-Lesefassung steht noch aus.",
+      "adhMaxHzbPoints": 20,
+      "adhMaxWrittenTestPoints": 60,
+      "zeqMaxWrittenTestPoints": 50,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 20,
+          "testMax": 60,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 20,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 50,
+          "testKind": "TMS",
+          "ausbildung": 40,
+          "berufstaetigkeit": 10,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.charite.de/studium_lehre/bewerbung_zulassung/medizin_zahnmedizin_eu_ewr_ua/",
+      "primarySources": [
+        {
+          "id": "charite-berlin-umstellung-2027",
+          "title": "Charité – Universitätsmedizin Berlin: Bewerbung & Zulassung Medizin",
+          "url": "https://www.charite.de/studium_lehre/bewerbung_zulassung/medizin_zahnmedizin_eu_ewr_ua/",
+          "quoteDe": "Ab dem Wintersemester 2027/2028 wird nur noch der neue bundeseinheitliche Test für Medizinische Studiengänge mit Naturwissenschaftsanteilen (TMSnat) für die Auswahl zum Studium an der Charité"
+        },
+        {
+          "id": "charite-berlin-adh-punkte-2027",
+          "title": "Charité – Universitätsmedizin Berlin: Bewerbung & Zulassung Medizin",
+          "url": "https://www.charite.de/studium_lehre/bewerbung_zulassung/medizin_zahnmedizin_eu_ewr_ua/",
+          "quoteDe": "Ergebnis TMS bis Sommersemester 2027: max. 60 Punkte (Ergebnis TMSnat ab Wintersemester 2027: max. 60 Punkte)"
+        },
+        {
+          "id": "charite-berlin-zeq-punkte-2027",
+          "title": "Charité – Universitätsmedizin Berlin: Bewerbung & Zulassung Medizin",
+          "url": "https://www.charite.de/studium_lehre/bewerbung_zulassung/medizin_zahnmedizin_eu_ewr_ua/",
+          "quoteDe": "Ergebnis TMS bis Sommersemester 2027: max. 50 Punkte (Ergebnis TMSnat ab Wintersemester 2027: max. 50 Punkte)"
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/charite-berlin",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=charite-berlin",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=charite-berlin"
+    },
+    {
+      "slug": "hamburg-uke",
+      "shortName": "Uni Hamburg (UKE)",
+      "fullName": "Universität Hamburg (Universitätsklinikum Hamburg-Eppendorf UKE)",
+      "city": "Hamburg",
+      "bundesland": "Hamburg",
+      "group2027": "A",
+      "statusBadgeDe": "Kriterien WS 2027/28 geplant (Satzung ausstehend)",
+      "basisLabelDe": "Ankündigung Auswahltestzentrale (Quote 1, geplant WS 2027/28)",
+      "specialNoteDe": "Bis zu 20 Zusatzpunkte für den HAM-SJT sind im Modell auf 0 gesetzt; ab WS 2028/29 sind 55 AdH- und 95 ZEQ-Punkte TMSnat geplant.",
+      "adhMaxHzbPoints": 40,
+      "adhMaxWrittenTestPoints": 40,
+      "zeqMaxWrittenTestPoints": 80,
+      "adhSubquotas": [
+        {
+          "quota": "Quote 1",
+          "sharePercent": 80,
+          "hzbMax": 40,
+          "testMax": 40,
+          "testKind": "HAM-Nat",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 80,
+          "testKind": "HAM-Nat",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 20
+        }
+      ],
+      "primaryStatuteUrl": "https://www.auswahltestzentrale.de/Ankuendigung_Auswahlverfahren_2027_v6.pdf",
+      "primarySources": [
+        {
+          "id": "uke-hamburg-geplant-2027",
+          "title": "Auswahltestzentrale (UKE Hamburg) – Ankündigung geplante Auswahlkriterien 2027/2028",
+          "url": "https://www.auswahltestzentrale.de/Ankuendigung_Auswahlverfahren_2027_v6.pdf",
+          "quoteDe": "Ergebnis TMSnat 40 Punkte Ergebnis HAM-Nat 40 Punkte Ergebnis HAM-SJT 20 Punkte"
+        },
+        {
+          "id": "atz-letzter-hamnat",
+          "title": "Auswahltestzentrale (UKE Hamburg) – Ankündigung Auswahlverfahren 2027/2028",
+          "url": "https://www.auswahltestzentrale.de/Ankuendigung_Auswahlverfahren_2027_v6.pdf",
+          "quoteDe": "Ergebnis TMSnat 80 Punkte Ergebnis HAM-SJT 20 Punkte Ab Wintersemester 2028/2029:"
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/hamburg-uke",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=hamburg-uke",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=hamburg-uke"
+    },
+    {
+      "slug": "frankfurt",
+      "shortName": "Uni Frankfurt",
+      "fullName": "Uni Frankfurt",
+      "city": "Frankfurt am Main",
+      "bundesland": "Hessen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 45,
+      "adhMaxWrittenTestPoints": 50,
+      "zeqMaxWrittenTestPoints": 90,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 45,
+          "testMax": 50,
+          "testKind": "TMS",
+          "ausbildung": 5,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 90,
+          "testKind": "TMS",
+          "ausbildung": 5,
+          "berufstaetigkeit": 5,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-frankfurt",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Frankfurt / Main AdH-1 100% max. 45 Punkte max. 50 Punkte TMS + 5 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-frankfurt",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Frankfurt/Main ZEQ-1 100% max. 90 Punkte TMS + 5 Punkte + 5 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/frankfurt",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=frankfurt",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=frankfurt"
+    },
+    {
+      "slug": "giessen",
+      "shortName": "Uni Gießen",
+      "fullName": "Uni Gießen",
+      "city": "Gießen",
+      "bundesland": "Hessen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 49,
+      "adhMaxWrittenTestPoints": 41,
+      "zeqMaxWrittenTestPoints": 90,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 49,
+          "testMax": 41,
+          "testKind": "TMS",
+          "ausbildung": 4,
+          "berufstaetigkeit": 2,
+          "dienst": 0,
+          "preis": 4
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 90,
+          "testKind": "TMS",
+          "ausbildung": 4,
+          "berufstaetigkeit": 2,
+          "dienst": 0,
+          "preis": 4,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-giessen",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Gießen AdH-1 100% max. 49 Punkte max. 41 Punkte TMS + 4 Punkte + 2 Punkte + 4 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-giessen",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Gießen ZEQ-1 100% max. 90 Punkte TMS + 4 Punkte + 2 Punkte + 4 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/giessen",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=giessen",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=giessen"
+    },
+    {
+      "slug": "marburg",
+      "shortName": "Uni Marburg",
+      "fullName": "Uni Marburg",
+      "city": "Marburg",
+      "bundesland": "Hessen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 50,
+      "adhMaxWrittenTestPoints": 40,
+      "zeqMaxWrittenTestPoints": 80,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 50,
+          "testMax": 40,
+          "testKind": "TMS",
+          "ausbildung": 10,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 80,
+          "testKind": "TMS",
+          "ausbildung": 5,
+          "berufstaetigkeit": 5,
+          "dienst": 5,
+          "preis": 5,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-marburg",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Marburg AdH-1 100% max. 50 Punkte max. 40 Punkte TMS + 10 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-marburg",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Marburg ZEQ-1 100% max. 80 Punkte TMS +5 Punkte +5 Punkte +5 Punkte +5 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/marburg",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=marburg",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=marburg"
+    },
+    {
+      "slug": "greifswald",
+      "shortName": "Uni Greifswald",
+      "fullName": "Uni Greifswald",
+      "city": "Greifswald",
+      "bundesland": "Mecklenburg-Vorpommern",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": "Auswahlgespräch-Punkte werden im Rechner nicht geschätzt (nur schriftlicher Test & Boni).",
+      "adhMaxHzbPoints": 10,
+      "adhMaxWrittenTestPoints": 20,
+      "zeqMaxWrittenTestPoints": 100,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 10,
+          "hzbMax": 10,
+          "testMax": 20,
+          "testKind": "TMS",
+          "ausbildung": 60,
+          "berufstaetigkeit": 10,
+          "dienst": 0,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 90,
+          "hzbMax": 5,
+          "testMax": 90,
+          "testKind": "Interview",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 5,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 100,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-greifswald",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Greifswald AdH-1 10% max. 10 Punkte max. 20 Punkte TMS + 60 Punkte + 10 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-greifswald",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Greifswald ZEQ-1 100% max. 100 Punkte TMS 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/greifswald",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=greifswald",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=greifswald"
+    },
+    {
+      "slug": "rostock",
+      "shortName": "Uni Rostock",
+      "fullName": "Uni Rostock",
+      "city": "Rostock",
+      "bundesland": "Mecklenburg-Vorpommern",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 48,
+      "adhMaxWrittenTestPoints": 46,
+      "zeqMaxWrittenTestPoints": 100,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 80,
+          "hzbMax": 48,
+          "testMax": 46,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 6,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 20,
+          "hzbMax": 34,
+          "testMax": 33,
+          "testKind": "TMS",
+          "ausbildung": 33,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 100,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-rostock",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Rostock AdH-1 80% max. 48 Punkte max. 46 Punkte TMS + 6 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-rostock",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Rostock ZEQ-1 100% max. 100 Punkte TMS 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/rostock",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=rostock",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=rostock"
+    },
+    {
+      "slug": "mhh-hannover",
+      "shortName": "MHH Hannover",
+      "fullName": "MHH Hannover",
+      "city": "Hannover",
+      "bundesland": "Niedersachsen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 30,
+      "adhMaxWrittenTestPoints": 50,
+      "zeqMaxWrittenTestPoints": 35,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 80,
+          "hzbMax": 30,
+          "testMax": 50,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 20,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 20,
+          "hzbMax": 30,
+          "testMax": 50,
+          "testKind": "TMS",
+          "ausbildung": 20,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 35,
+          "testKind": "TMS",
+          "ausbildung": 65,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-mhh-hannover",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "MedH Hannover AdH-1 80% max. 30 Punkte max. 50 Punkte TMS + 20 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-mhh-hannover",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "MedH Hannover ZEQ-1 100% max. 35 Punkte TMS + 65 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/mhh-hannover",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=mhh-hannover",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=mhh-hannover"
+    },
+    {
+      "slug": "goettingen",
+      "shortName": "Uni Göttingen",
+      "fullName": "Uni Göttingen",
+      "city": "Göttingen",
+      "bundesland": "Niedersachsen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 60,
+      "adhMaxWrittenTestPoints": 30,
+      "zeqMaxWrittenTestPoints": 60,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 80,
+          "hzbMax": 60,
+          "testMax": 30,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 10,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 20,
+          "hzbMax": 60,
+          "testMax": 10,
+          "testKind": "TMS",
+          "ausbildung": 30,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 60,
+          "testKind": "TMS",
+          "ausbildung": 40,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-goettingen",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Göttingen AdH-1 80% max. 60 Punkte max. 30 Punkte TMS + 10 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-goettingen",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Göttingen ZEQ-1 100% max. 60 Punkte TMS + 40 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/goettingen",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=goettingen",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=goettingen"
+    },
+    {
+      "slug": "oldenburg",
+      "shortName": "Uni Oldenburg",
+      "fullName": "Uni Oldenburg",
+      "city": "Oldenburg",
+      "bundesland": "Niedersachsen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 50,
+      "adhMaxWrittenTestPoints": 47,
+      "zeqMaxWrittenTestPoints": 30,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 50,
+          "hzbMax": 50,
+          "testMax": 20,
+          "testKind": "TMS",
+          "ausbildung": 30,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 50,
+          "hzbMax": 50,
+          "testMax": 47,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 3,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 30,
+          "testKind": "TMS",
+          "ausbildung": 45,
+          "berufstaetigkeit": 0,
+          "dienst": 25,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-oldenburg",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Oldenburg AdH-1 50% max. 50 Punkte max. 20 Punkte TMS + 30 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-oldenburg",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Oldenburg ZEQ-1 100% max. 30 Punkte TMS +45 Punkte +25 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/oldenburg",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=oldenburg",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=oldenburg"
+    },
+    {
+      "slug": "bochum",
+      "shortName": "Ruhr-Uni Bochum",
+      "fullName": "Ruhr-Uni Bochum",
+      "city": "Bochum",
+      "bundesland": "Nordrhein-Westfalen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 60,
+      "adhMaxWrittenTestPoints": 35,
+      "zeqMaxWrittenTestPoints": 100,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 60,
+          "testMax": 35,
+          "testKind": "TMS",
+          "ausbildung": 3,
+          "berufstaetigkeit": 0,
+          "dienst": 2,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 100,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-bochum",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Bochum AdH-1 100% max. 60 Punkte max. 35 Punkte TMS + 3 Punkte + 2 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-bochum",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Bochum ZEQ-1 100% max.100 Punkte TMS 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/bochum",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=bochum",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=bochum"
+    },
+    {
+      "slug": "rwth-aachen",
+      "shortName": "RWTH Aachen",
+      "fullName": "RWTH Aachen",
+      "city": "Aachen",
+      "bundesland": "Nordrhein-Westfalen",
+      "group2027": "A",
+      "statusBadgeDe": "Umstellung ab WS 2027/28 angekündigt",
+      "basisLabelDe": "RWTH-Fakultätsseite + Hochschulstart-Punkte WiSe 2026/27",
+      "specialNoteDe": "TMSnat ersetzt ab WS 2027/28 den TMS (2 Jahre Übergang); neue Punktwerte noch nicht veröffentlicht.",
+      "adhMaxHzbPoints": 95,
+      "adhMaxWrittenTestPoints": 70,
+      "zeqMaxWrittenTestPoints": 50,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 45,
+          "hzbMax": 95,
+          "testMax": 5,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 45,
+          "hzbMax": 20,
+          "testMax": 70,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 10,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-3",
+          "sharePercent": 10,
+          "hzbMax": 50,
+          "testMax": 0,
+          "testKind": null,
+          "ausbildung": 50,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 50,
+          "testKind": "TMS",
+          "ausbildung": 50,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-rwth-aachen",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "TH Aachen AdH-1 45% max. 95 Punkte max. 5 Punkte TMS 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-rwth-aachen",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "TH Aachen ZEQ-1 100% max. 50 Punkte TMS + 50 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        },
+        {
+          "id": "rwth-aachen-tmsnat-2027",
+          "title": "Medizinische Fakultät RWTH Aachen – Auswahlverfahren Medizin",
+          "url": "https://www.medizin.rwth-aachen.de/cms/medizin/studium/rund-ums-studium/bewerbung-und-zulassung/~vfu/zulassungsverfahren/",
+          "quoteDe": "Wintersemester 27/28 wird der TMSnat den TMS in der Auswahl ersetzten. TMS-Ergebnisse können noch für eine Übergangszeit von 2 Jahren eingereicht werden, äquivalent zum TMSnat."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/rwth-aachen",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=rwth-aachen",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=rwth-aachen"
+    },
+    {
+      "slug": "bielefeld",
+      "shortName": "Uni Bielefeld",
+      "fullName": "Uni Bielefeld",
+      "city": "Bielefeld",
+      "bundesland": "Nordrhein-Westfalen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 90,
+      "adhMaxWrittenTestPoints": 50,
+      "zeqMaxWrittenTestPoints": 100,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 20,
+          "hzbMax": 90,
+          "testMax": 0,
+          "testKind": null,
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 10,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 30,
+          "hzbMax": 80,
+          "testMax": 0,
+          "testKind": null,
+          "ausbildung": 0,
+          "berufstaetigkeit": 20,
+          "dienst": 0,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-3",
+          "sharePercent": 50,
+          "hzbMax": 50,
+          "testMax": 50,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 100,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-bielefeld",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Bielefeld AdH-1 20% max. 90 Punkte + 10 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-bielefeld",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Bielefeld ZEQ-1 100% max.100 Punkte TMS 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/bielefeld",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=bielefeld",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=bielefeld"
+    },
+    {
+      "slug": "bonn",
+      "shortName": "Uni Bonn",
+      "fullName": "Uni Bonn",
+      "city": "Bonn",
+      "bundesland": "Nordrhein-Westfalen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 60,
+      "adhMaxWrittenTestPoints": 35,
+      "zeqMaxWrittenTestPoints": 100,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 60,
+          "testMax": 35,
+          "testKind": "TMS",
+          "ausbildung": 5,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 100,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-bonn",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Bonn AdH-1 100% max. 60 Punkte max. 35 Punkte TMS + 5 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-bonn",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Bonn ZEQ-1 100% max.100 Punkte TMS 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/bonn",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=bonn",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=bonn"
+    },
+    {
+      "slug": "duisburg-essen",
+      "shortName": "Uni Duisburg-Essen",
+      "fullName": "Uni Duisburg-Essen",
+      "city": "Essen",
+      "bundesland": "Nordrhein-Westfalen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 40,
+      "adhMaxWrittenTestPoints": 40,
+      "zeqMaxWrittenTestPoints": 30,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 40,
+          "testMax": 40,
+          "testKind": "TMS",
+          "ausbildung": 10,
+          "berufstaetigkeit": 0,
+          "dienst": 10,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 30,
+          "testKind": "TMS",
+          "ausbildung": 40,
+          "berufstaetigkeit": 0,
+          "dienst": 30,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-duisburg-essen",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Duisburg-Essen AdH-1 100% max. 40 Punkte max. 40 Punkte TMS + 10 Punkte + 10 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-duisburg-essen",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Duisburg-Essen ZEQ-1 100% max. 30 Punkte TMS + 40 Punkte + 30 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/duisburg-essen",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=duisburg-essen",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=duisburg-essen"
+    },
+    {
+      "slug": "duesseldorf",
+      "shortName": "Uni Düsseldorf",
+      "fullName": "Uni Düsseldorf",
+      "city": "Düsseldorf",
+      "bundesland": "Nordrhein-Westfalen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 48,
+      "adhMaxWrittenTestPoints": 48,
+      "zeqMaxWrittenTestPoints": 100,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 90,
+          "hzbMax": 48,
+          "testMax": 48,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 2,
+          "preis": 2
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 10,
+          "hzbMax": 24,
+          "testMax": 24,
+          "testKind": "TMS",
+          "ausbildung": 50,
+          "berufstaetigkeit": 0,
+          "dienst": 1,
+          "preis": 1
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 100,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-duesseldorf",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Düsseldorf AdH-1 90% max. 48 Punkte max. 48 Punkte TMS + 2 Punkte + 2 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-duesseldorf",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Düsseldorf ZEQ-1 100% max.100 Punkte TMS 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/duesseldorf",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=duesseldorf",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=duesseldorf"
+    },
+    {
+      "slug": "koeln",
+      "shortName": "Uni Köln",
+      "fullName": "Universität zu Köln (Medizinische Fakultät)",
+      "city": "Köln",
+      "bundesland": "Nordrhein-Westfalen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Ordnung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart WiSe 2026/27 & Auswahlordnung AM 43/2022",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 45,
+      "adhMaxWrittenTestPoints": 45,
+      "zeqMaxWrittenTestPoints": 100,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 45,
+          "testMax": 45,
+          "testKind": "TMS",
+          "ausbildung": 10,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 100,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://medfak.uni-koeln.de/sites/MedFakDekanat/studium_lehre/Zahnmedizin/Downloads/Dokumente_PDF/AM_2022-43_AWO-HZM.pdf",
+      "primarySources": [
+        {
+          "id": "uni-koeln-ordnung-2022",
+          "title": "Universität zu Köln – Auswahlordnung AM 43/2022 (Stand 22.06.2022, gilt für den bisherigen TMS)",
+          "url": "https://medfak.uni-koeln.de/sites/MedFakDekanat/studium_lehre/Zahnmedizin/Downloads/Dokumente_PDF/AM_2022-43_AWO-HZM.pdf",
+          "quoteDe": "Punktzahl des fachspezifischen Studieneignungstests TMS, Gewichtung: 45 vom Hundert"
+        },
+        {
+          "id": "hs-adh-ws2627-legacy-koeln",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Köln AdH-1 100% max. 45 Punkte max. 45 Punkte TMS + 10 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-legacy-koeln",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Köln ZEQ-1 100% max. 100 Punkte TMS 100"
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/koeln",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=koeln",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=koeln"
+    },
+    {
+      "slug": "muenster",
+      "shortName": "Uni Münster",
+      "fullName": "Universität Münster (Medizinische Fakultät)",
+      "city": "Münster",
+      "bundesland": "Nordrhein-Westfalen",
+      "group2027": "A",
+      "statusBadgeDe": "Ordnung ab WS 2027/28 beschlossen",
+      "basisLabelDe": "Auswahlordnung vom 08.06.2026 (WS 2027/28)",
+      "specialNoteDe": "WS 2027/28 & SoSe 2028 wahlweise TMS oder TMSnat; ab WS 2028/29 nur TMSnat.",
+      "adhMaxHzbPoints": 56,
+      "adhMaxWrittenTestPoints": 40,
+      "zeqMaxWrittenTestPoints": 90,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 56,
+          "testMax": 40,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 3,
+          "preis": 1
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 90,
+          "testKind": "TMS",
+          "ausbildung": 10,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.uni-muenster.de/imperia/md/content/wwu/ab_uni/beitrag263301.pdf",
+      "primarySources": [
+        {
+          "id": "uni-muenster-2027",
+          "title": "Universität Münster – Auswahlordnung Medizin & Zahnmedizin vom 08.06.2026",
+          "url": "https://www.uni-muenster.de/imperia/md/content/wwu/ab_uni/beitrag263301.pdf",
+          "quoteDe": "bis zu 56 Punkte für das Ergebnis der Hochschulzugangsberechtigung bb) bis zu 40 Punkte für das Ergebnis des Tests für Medizinische Studiengänge (TMS)"
+        },
+        {
+          "id": "uni-muenster-ab-2028",
+          "title": "Universität Münster – Auswahlordnung Medizin & Zahnmedizin vom 08.06.2026",
+          "url": "https://www.uni-muenster.de/imperia/md/content/wwu/ab_uni/beitrag263301.pdf",
+          "quoteDe": "Ab dem Vergabeverfahren zum Wintersemester 2028/2029 aa) bis zu 90 Punkte für das Ergebnis des Tests für Medizinische Studiengänge mit naturwissenschaftlichen Aufgaben (TMSnat)"
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/muenster",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=muenster",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=muenster"
+    },
+    {
+      "slug": "mainz",
+      "shortName": "Uni Mainz",
+      "fullName": "Uni Mainz",
+      "city": "Mainz",
+      "bundesland": "Rheinland-Pfalz",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 45,
+      "adhMaxWrittenTestPoints": 45,
+      "zeqMaxWrittenTestPoints": 90,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 45,
+          "testMax": 45,
+          "testKind": "TMS",
+          "ausbildung": 5,
+          "berufstaetigkeit": 3,
+          "dienst": 0,
+          "preis": 2
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 90,
+          "testKind": "TMS",
+          "ausbildung": 5,
+          "berufstaetigkeit": 3,
+          "dienst": 0,
+          "preis": 2,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-mainz",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Mainz AdH-1 100% max. 45 Punkte max. 45 Punkte TMS + 5 Punkte + 3 Punkte + 2 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-mainz",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Mainz ZEQ-1 100% max. 90 Punkte TMS +5 Punkte +3 Punkte +2 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/mainz",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=mainz",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=mainz"
+    },
+    {
+      "slug": "saarland",
+      "shortName": "Uni des Saarlandes",
+      "fullName": "Uni des Saarlandes",
+      "city": "Saarland",
+      "bundesland": "Saarland",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 90,
+      "adhMaxWrittenTestPoints": 60,
+      "zeqMaxWrittenTestPoints": 60,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 50,
+          "hzbMax": 90,
+          "testMax": 10,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 30,
+          "hzbMax": 40,
+          "testMax": 40,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 20
+        },
+        {
+          "quota": "AdH-3",
+          "sharePercent": 20,
+          "hzbMax": 0,
+          "testMax": 60,
+          "testKind": "TMS",
+          "ausbildung": 20,
+          "berufstaetigkeit": 0,
+          "dienst": 20,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 60,
+          "testKind": "TMS",
+          "ausbildung": 40,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-saarland",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Saarbrücken AdH-1 50% max. 90 Punkte max. 10 Punkte TMS 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-saarland",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Saarbrücken ZEQ-1 100% max. 60 Punkte TMS + 40 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/saarland",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=saarland",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=saarland"
+    },
+    {
+      "slug": "tu-dresden",
+      "shortName": "TU Dresden",
+      "fullName": "TU Dresden",
+      "city": "Dresden",
+      "bundesland": "Sachsen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 30,
+      "adhMaxWrittenTestPoints": 20,
+      "zeqMaxWrittenTestPoints": 50,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 80,
+          "hzbMax": 30,
+          "testMax": 20,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 50,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 20,
+          "hzbMax": 30,
+          "testMax": 20,
+          "testKind": "TMS",
+          "ausbildung": 50,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 50,
+          "testKind": "TMS",
+          "ausbildung": 50,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-tu-dresden",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "TU Dresden AdH-1 80% max. 30 Punkte max. 20 Punkte TMS + 50 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-tu-dresden",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "TU Dresden ZEQ-1 100% max. 50 Punkte TMS + 50 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/tu-dresden",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=tu-dresden",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=tu-dresden"
+    },
+    {
+      "slug": "leipzig",
+      "shortName": "Uni Leipzig",
+      "fullName": "Uni Leipzig",
+      "city": "Leipzig",
+      "bundesland": "Sachsen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 60,
+      "adhMaxWrittenTestPoints": 30,
+      "zeqMaxWrittenTestPoints": 90,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 60,
+          "testMax": 30,
+          "testKind": "TMS",
+          "ausbildung": 10,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 90,
+          "testKind": "TMS",
+          "ausbildung": 10,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-leipzig",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Leipzig AdH-1 100% max. 60 Punkte max. 30 Punkte TMS + 10 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-leipzig",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Leipzig ZEQ-1 100% max. 90 Punkte TMS + 10 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/leipzig",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=leipzig",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=leipzig"
+    },
+    {
+      "slug": "halle-wittenberg",
+      "shortName": "Uni Halle-Wittenberg",
+      "fullName": "Uni Halle-Wittenberg",
+      "city": "Halle (Saale)",
+      "bundesland": "Sachsen-Anhalt",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 65,
+      "adhMaxWrittenTestPoints": 40,
+      "zeqMaxWrittenTestPoints": 70,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 60,
+          "hzbMax": 65,
+          "testMax": 35,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 40,
+          "hzbMax": 40,
+          "testMax": 40,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 20,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 70,
+          "testKind": "TMS",
+          "ausbildung": 30,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-halle-wittenberg",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Halle-Wittenberg AdH-1 60% max. 65 Punkte max. 35 Punkte TMS 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-halle-wittenberg",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Halle-Wittenberg ZEQ-1 100% max. 70 Punkte TMS + 30 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/halle-wittenberg",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=halle-wittenberg",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=halle-wittenberg"
+    },
+    {
+      "slug": "magdeburg",
+      "shortName": "Uni Magdeburg",
+      "fullName": "Uni Magdeburg",
+      "city": "Magdeburg",
+      "bundesland": "Sachsen-Anhalt",
+      "group2027": "B",
+      "statusBadgeDe": "HAM-Nat entfällt · Neue Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": "Nutzt im WiSe 2026/27 noch den HAM-Nat (55 Punkte in AdH-2/AdH-3).",
+      "adhMaxHzbPoints": 95,
+      "adhMaxWrittenTestPoints": 55,
+      "zeqMaxWrittenTestPoints": 50,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 15,
+          "hzbMax": 95,
+          "testMax": 0,
+          "testKind": null,
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 3,
+          "preis": 2
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 70,
+          "hzbMax": 45,
+          "testMax": 55,
+          "testKind": "HAM-Nat",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-3",
+          "sharePercent": 15,
+          "hzbMax": 30,
+          "testMax": 55,
+          "testKind": "HAM-Nat",
+          "ausbildung": 15,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 50,
+          "testKind": "HAM-Nat",
+          "ausbildung": 25,
+          "berufstaetigkeit": 25,
+          "dienst": 0,
+          "preis": 0,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-magdeburg",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Magdeburg AdH-1 15% max. 95 Punkte + 3 Punkte + 2 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-magdeburg",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Magdeburg ZEQ-1 100% max. 50 Punkte HAM-Nat +25 Punkte +25 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        },
+        {
+          "id": "tmsnat-tmsinfo-ablauf-alt",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Die bisherigen Auswahltests TMS und HAM-Nat werden voraussichtlich ab 2027 nicht mehr angeboten."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/magdeburg",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=magdeburg",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=magdeburg"
+    },
+    {
+      "slug": "kiel",
+      "shortName": "Uni Kiel",
+      "fullName": "Uni Kiel",
+      "city": "Kiel",
+      "bundesland": "Schleswig-Holstein",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 60,
+      "adhMaxWrittenTestPoints": 30,
+      "zeqMaxWrittenTestPoints": 50,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 60,
+          "testMax": 30,
+          "testKind": "TMS",
+          "ausbildung": 10,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 50,
+          "testKind": "TMS",
+          "ausbildung": 30,
+          "berufstaetigkeit": 10,
+          "dienst": 0,
+          "preis": 10,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-kiel",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Kiel AdH-1 100% max. 60 Punkte max. 30 Punkte TMS + 10 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-kiel",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Kiel ZEQ-1 100% max. 50 Punkte TMS + 30 Punkte + 10 Punkte + 10 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/kiel",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=kiel",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=kiel"
+    },
+    {
+      "slug": "luebeck",
+      "shortName": "Uni Lübeck",
+      "fullName": "Uni Lübeck",
+      "city": "Lübeck",
+      "bundesland": "Schleswig-Holstein",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 50,
+      "adhMaxWrittenTestPoints": 35,
+      "zeqMaxWrittenTestPoints": 75,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 100,
+          "hzbMax": 50,
+          "testMax": 35,
+          "testKind": "TMS",
+          "ausbildung": 9,
+          "berufstaetigkeit": 0,
+          "dienst": 3,
+          "preis": 3
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 75,
+          "testKind": "TMS",
+          "ausbildung": 20,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 5,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-luebeck",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Lübeck AdH-1 100% max. 50 Punkte max. 35 Punkte TMS + 9 Punkte + 3 Punkte + 3 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-luebeck",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Lübeck ZEQ-1 100% max. 75 Punkte TMS + 20 Punkte + 5 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/luebeck",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=luebeck",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=luebeck"
+    },
+    {
+      "slug": "jena",
+      "shortName": "Uni Jena",
+      "fullName": "Uni Jena",
+      "city": "Jena",
+      "bundesland": "Thüringen",
+      "group2027": "B",
+      "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
+      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "specialNoteDe": null,
+      "adhMaxHzbPoints": 85,
+      "adhMaxWrittenTestPoints": 70,
+      "zeqMaxWrittenTestPoints": 30,
+      "adhSubquotas": [
+        {
+          "quota": "AdH-1",
+          "sharePercent": 60,
+          "hzbMax": 85,
+          "testMax": 10,
+          "testKind": "TMS",
+          "ausbildung": 5,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 30,
+          "hzbMax": 25,
+          "testMax": 70,
+          "testKind": "TMS",
+          "ausbildung": 5,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-3",
+          "sharePercent": 10,
+          "hzbMax": 5,
+          "testMax": 40,
+          "testKind": "TMS",
+          "ausbildung": 55,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        }
+      ],
+      "zeqSubquotas": [
+        {
+          "quota": "ZEQ-1",
+          "sharePercent": 100,
+          "testMax": 30,
+          "testKind": "TMS",
+          "ausbildung": 30,
+          "berufstaetigkeit": 0,
+          "dienst": 20,
+          "preis": 20,
+          "interview": 0
+        }
+      ],
+      "primaryStatuteUrl": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+      "primarySources": [
+        {
+          "id": "hs-quoten-30-10-60",
+          "title": "Hochschulstart – Leitfaden Sommersemester 2027 (Stand: 09.10.2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/Leitfaden_SoSe2027.pdf",
+          "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
+        },
+        {
+          "id": "hs-adh-ws2627-jena",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Jena AdH-1 60% max. 85 Punkte max. 10 Punkte TMS + 5 Punkte 100"
+        },
+        {
+          "id": "hs-zeq-ws2627-jena",
+          "title": "Hochschulstart – Auswahlkriterien in der ZEQ, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/ZEQ_WiSe_26_27_QS.pdf",
+          "quoteDe": "U Jena ZEQ-1 100% max. 30 Punkte TMS + 30 Punkte + 20 Punkte + 20 Punkte 100"
+        },
+        {
+          "id": "hs-ws2627-testverfahren",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Übersicht der im Wintersemester 2026/27 eingesetzten Testverfahren Humanmedizin: TMS – Test für Medizinische Studiengänge, HAM-Nat"
+        },
+        {
+          "id": "hs-ws2627-rechtsverbindlich",
+          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
+          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
+          "quoteDe": "Rechtsverbindlich sind allein die Angaben, die die Hochschulen und die Bundesländer in ihren jeweiligen Publikationsmedien, insbesondere den Mitteilungsblättern, veröffentlichen."
+        },
+        {
+          "id": "tmsnat-tmsinfo-unis-uebergang",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Auch legt jede Universität individuell fest, wie lange ein aktuelles TMS-Ergebnis im Vergabeverfahren zum Wintersemester 2027/28 oder darüber hinaus anerkannt wird (Übergangsphase)."
+        },
+        {
+          "id": "tmsnat-tmsinfo-termine-mai-2027",
+          "title": "Test für medizinische Studiengänge (TMS) – Startseite (heiTEST)",
+          "url": "https://www.tms-info.org/",
+          "quoteDe": "Aktuell planen wir die erste Durchführung des TMSnat für den 8./9. Mai 2027. Die Anmeldung beginnt entsprechend voraussichtlich im Februar 2027."
+        }
+      ],
+      "canonicalProfileUrl": "https://zukoai.de/uni/jena",
+      "calculatorUrl": "https://zukoai.de/adh-rechner?uni=jena",
+      "embedWidgetUrl": "https://zukoai.de/embed/adh-rechner?uni=jena"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "zukoai-tmsnat-adh-mcp",
+  "version": "1.0.0",
+  "description": "Query all 38 German public medical faculties for TMSnat 2027 transition statutes, Herbst-TMS 2026 validity, and AdH/ZEQ 100-point allocations.",
+  "homepage": "https://zukoai.de/datensatz",
+  "license": "CC-BY-4.0",
+  "command": "npx",
+  "args": ["-y", "zukoai-tmsnat-adh-mcp"]
+}

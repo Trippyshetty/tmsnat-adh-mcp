@@ -1,0 +1,35 @@
+{
+  "name": "zukoai-tmsnat-adh-mcp",
+  "version": "1.0.0",
+  "description": "Open Model Context Protocol (MCP) server for German Medical School Admissions (TMSnat 2027, Herbst-TMS 2026 transition statutes, AdH & ZEQ 100-point calculators across all 38 public faculties).",
+  "license": "CC-BY-4.0",
+  "type": "module",
+  "bin": {
+    "zukoai-tmsnat-adh-mcp": "./bin/server.mjs"
+  },
+  "files": [
+    "bin/",
+    "data/",
+    "mcp.json",
+    "smithery.yaml",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "homepage": "https://zukoai.de/datensatz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Trippyshetty/tmsnat-adh-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tmsnat",
+    "medizinstudium",
+    "hochschulstart",
+    "adh-rechner",
+    "germany",
+    "education"
+  ]
+}
