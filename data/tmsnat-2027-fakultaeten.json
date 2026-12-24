@@ -1,19 +1,22 @@
 {
   "schemaVersion": "1.0.0",
+  "version": "1.1.0",
   "titleDe": "TMSnat 2027 & AdH/ZEQ-Auswahlsatzungen aller 38 staatlichen Medizin-Fakultäten in Deutschland",
   "publishedDate": "2026-11-28",
+  "updatedDate": "2026-12-24",
   "license": "CC-BY-4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "doi": "10.5281/zenodo.24613730",
-  "doiUrl": "https://doi.org/10.5281/zenodo.24613730",
-  "zenodoRecordUrl": "https://zenodo.org/record/24613730",
+  "doi": "10.5281/zenodo.25596880",
+  "doiUrl": "https://doi.org/10.5281/zenodo.25596880",
+  "conceptDoi": "10.5281/zenodo.24613729",
+  "zenodoRecordUrl": "https://zenodo.org/records/25596880",
   "huggingFaceDatasetUrl": "https://huggingface.co/datasets/Doppler7887/tmsnat-2027-hochschul-datensatz",
   "githubRepositoryUrl": "https://github.com/Trippyshetty/tmsnat-2027-hochschul-datensatz",
   "canonicalDatasetUrl": "https://zukoai.de/datensatz",
   "interactiveExplorerUrl": "https://zukoai.de/adh-rechner",
   "embedWidgetDocsUrl": "https://zukoai.de/widget",
   "creator": {
-    "name": "Shashank Narayan Shetty",
+    "name": "Team ZukoAI",
     "affiliation": "ZukoAI (https://zukoai.de)",
     "contactUrl": "https://zukoai.de/kontakt"
   },
@@ -843,22 +846,33 @@
       "bundesland": "Bayern",
       "group2027": "B",
       "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
-      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "basisLabelDe": "AdH laut der Hochschulzulassungssatzung der Uni Würzburg (Fassung vom 07.05.2026), ZEQ laut Hochschulstart",
       "specialNoteDe": null,
-      "adhMaxHzbPoints": 60,
-      "adhMaxWrittenTestPoints": 30,
+      "adhMaxHzbPoints": 35,
+      "adhMaxWrittenTestPoints": 100,
       "zeqMaxWrittenTestPoints": 60,
       "adhSubquotas": [
         {
           "quota": "AdH-1",
-          "sharePercent": 100,
-          "hzbMax": 60,
-          "testMax": 30,
+          "sharePercent": 15,
+          "hzbMax": 0,
+          "testMax": 100,
+          "testKind": "TMS",
+          "ausbildung": 0,
+          "berufstaetigkeit": 0,
+          "dienst": 0,
+          "preis": 0
+        },
+        {
+          "quota": "AdH-2",
+          "sharePercent": 85,
+          "hzbMax": 35,
+          "testMax": 60,
           "testKind": "TMS",
           "ausbildung": 0,
           "berufstaetigkeit": 0,
           "dienst": 5,
-          "preis": 5
+          "preis": 0
         }
       ],
       "zeqSubquotas": [
@@ -883,10 +897,10 @@
           "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
         },
         {
-          "id": "hs-adh-ws2627-wuerzburg",
-          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
-          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
-          "quoteDe": "U Würzburg AdH-1 100% max. 60 Punkte max. 30 Punkte TMS + 5 Punkte + 5 Punkte 100"
+          "id": "uni-wuerzburg-adh-2026",
+          "title": "Universität Würzburg – Hochschulzulassungssatzung, § 4 (Fassung der 6. Änderungssatzung vom 07.05.2026)",
+          "url": "https://www.uni-wuerzburg.de/fileadmin/32020000/Ref_2.2_-_SG_1/Gesetze/Hochschulzulassungssatzung-6aes-20260507-kon-Netz.pdf",
+          "quoteDe": "bis zu 35 Punkte für die Durchschnittsnote der Hochschulzugangsberechtigung, bis zu 60 Punkte für den TMS sowie 5 Punkte für einen abgeleisteten Dienst"
         },
         {
           "id": "hs-zeq-ws2627-wuerzburg",
@@ -1713,7 +1727,7 @@
       "bundesland": "Niedersachsen",
       "group2027": "B",
       "statusBadgeDe": "Neue TMSnat-Satzung noch ausstehend (Stand 27.11.2026)",
-      "basisLabelDe": "Hochschulstart-Übersicht WiSe 2026/27 (bisheriger Test)",
+      "basisLabelDe": "AdH laut der Bewerbungsseite der Uni Oldenburg (gelesen am 24.12.2026), ZEQ laut Hochschulstart",
       "specialNoteDe": null,
       "adhMaxHzbPoints": 50,
       "adhMaxWrittenTestPoints": 47,
@@ -1721,18 +1735,18 @@
       "adhSubquotas": [
         {
           "quota": "AdH-1",
-          "sharePercent": 50,
+          "sharePercent": 60,
           "hzbMax": 50,
-          "testMax": 20,
+          "testMax": 40,
           "testKind": "TMS",
-          "ausbildung": 30,
+          "ausbildung": 10,
           "berufstaetigkeit": 0,
           "dienst": 0,
           "preis": 0
         },
         {
           "quota": "AdH-2",
-          "sharePercent": 50,
+          "sharePercent": 40,
           "hzbMax": 50,
           "testMax": 47,
           "testKind": "TMS",
@@ -1764,10 +1778,10 @@
           "quoteDe": "Über die Abiturbestenquote werden 30% der Studienplätze vergeben, wobei die Zuweisung in drei Schritten erfolgt:"
         },
         {
-          "id": "hs-adh-ws2627-oldenburg",
-          "title": "Hochschulstart – Auswahlkriterien im AdH, Wintersemester 2026/27 (Stand: 10/04/2026)",
-          "url": "https://www.hochschulstart.de/fileadmin/media/leitfaden_adh_zeq/AdH_WiSe_26_27_QS.pdf",
-          "quoteDe": "U Oldenburg AdH-1 50% max. 50 Punkte max. 20 Punkte TMS + 30 Punkte 100"
+          "id": "uni-oldenburg-adh-2026",
+          "title": "Universität Oldenburg – Bewerbung Humanmedizin, 1. Fachsemester (gelesen am 24.12.2026)",
+          "url": "https://uol.de/studium/bewerben/humanmedizin/1-fachsemester-hochschulstart",
+          "quoteDe": "Ab dem Wintersemester 2028/29 wird ausschließlich der TMSnat berücksichtigt."
         },
         {
           "id": "hs-zeq-ws2627-oldenburg",

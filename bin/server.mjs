@@ -9,7 +9,7 @@
  *   - https://zukoai.de/adh-rechner
  *   - https://zukoai.de/tms-ergebnis-check
  *   - https://zukoai.de/uebergangsregeln
- *   - https://zukoai.de/datensatz (CERN Zenodo DOI: 10.5281/zenodo.24613730)
+ *   - https://zukoai.de/datensatz (CERN Zenodo DOI: 10.5281/zenodo.25596880)
  */
 
 import fs from 'node:fs';
@@ -207,7 +207,7 @@ function handleCallTool(name, args = {}) {
     return {
       citation: {
         source: 'ZukoAI Open Medical Admissions Dataset (CC-BY-4.0)',
-        doi: 'https://doi.org/10.5281/zenodo.24613730',
+        doi: 'https://doi.org/10.5281/zenodo.25596880',
         transitionMatrixUrl: 'https://zukoai.de/uebergangsregeln',
       },
       count: list.length,
@@ -238,7 +238,7 @@ function handleCallTool(name, args = {}) {
         profileUrl: `https://zukoai.de/uni/${match.slug}`,
         calculatorUrl: `https://zukoai.de/adh-rechner?uni=${match.slug}`,
         herbstTmsCheckUrl: 'https://zukoai.de/tms-ergebnis-check',
-        zenodoDoiUrl: 'https://doi.org/10.5281/zenodo.24613730',
+        zenodoDoiUrl: 'https://doi.org/10.5281/zenodo.25596880',
       },
     };
   }
@@ -257,7 +257,7 @@ function handleCallTool(name, args = {}) {
       },
       interactiveWebCalculator: 'https://zukoai.de/adh-rechner',
       herbstTmsDecisionEngine: 'https://zukoai.de/tms-ergebnis-check',
-      doi: 'https://doi.org/10.5281/zenodo.24613730',
+      doi: 'https://doi.org/10.5281/zenodo.25596880',
       top15ByAdhModelPoints: evaluated.slice(0, 15),
       totalFacultiesEvaluated: evaluated.length,
     };

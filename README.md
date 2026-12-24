@@ -1,19 +1,14 @@
 # zukoai-tmsnat-adh-mcp — Open MCP Server for German Medical Admissions (TMSnat 2027 & AdH/ZEQ)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24613730.svg)](https://doi.org/10.5281/zenodo.24613730)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25596880.svg)](https://doi.org/10.5281/zenodo.25596880)
 
 Zero-dependency **Model Context Protocol (MCP)** stdio server exposing verified selection statutes, **TMSnat 2027** transition rules, **Herbst-TMS 2026** validity (`ab 18.12.2026`), and 100-point **AdH / ZEQ** model calculators across all **38 public German medical faculties** (*Staatsexamen Humanmedizin*).
 
 - **Interactive AdH & ZEQ Calculator:** [https://zukoai.de/adh-rechner](https://zukoai.de/adh-rechner)
-- **90-Day TMSnat 2027 Preparation Guide:** [https://zukoai.de/tmsnat-vorbereitung](https://zukoai.de/tmsnat-vorbereitung)
-- **TMSnat vs. Legacy TMS 2027 Transition Matrix:** [https://zukoai.de/tmsnat-vs-tms](https://zukoai.de/tmsnat-vs-tms)
-- **TMSnat Preparation Format Comparison:** [https://zukoai.de/tmsnat-vorbereitung-vergleich](https://zukoai.de/tmsnat-vorbereitung-vergleich)
-- **Subtest Hub — Naturwissenschaftliche Kenntnisse:** [https://zukoai.de/untertests/naturwissenschaftliche-kenntnisse](https://zukoai.de/untertests/naturwissenschaftliche-kenntnisse)
-- **Free TMSnat Anki Decks (.apkg & AnkiWeb 1865597710):** [https://zukoai.de/anki-decks](https://zukoai.de/anki-decks)
 - **Herbst-TMS 2026 Decision Check:** [https://zukoai.de/tms-ergebnis-check](https://zukoai.de/tms-ergebnis-check)
 - **2027/2028 Transition Rules Table:** [https://zukoai.de/uebergangsregeln](https://zukoai.de/uebergangsregeln)
 - **Open CC-BY-4.0 Dataset & Methodology:** [https://zukoai.de/datensatz](https://zukoai.de/datensatz)
-- **CERN Zenodo Archive:** [https://doi.org/10.5281/zenodo.24613730](https://doi.org/10.5281/zenodo.24613730)
+- **CERN Zenodo Archive:** [https://doi.org/10.5281/zenodo.25596880](https://doi.org/10.5281/zenodo.25596880)
 
 ## Tools Exposed Over MCP (`stdio`)
 
