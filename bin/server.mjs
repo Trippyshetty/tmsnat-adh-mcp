@@ -9,7 +9,7 @@
  *   - https://zukoai.de/adh-rechner
  *   - https://zukoai.de/tms-ergebnis-check
  *   - https://zukoai.de/uebergangsregeln
- *   - https://zukoai.de/datensatz (CERN Zenodo DOI: 10.5281/zenodo.25596880)
+ *   - https://zukoai.de/datensatz (CERN Zenodo DOI: 10.5281/zenodo.25652752)
  */
 
 import fs from 'node:fs';
@@ -22,58 +22,15 @@ const DATA_PATH = path.join(__dirname, '../data/tmsnat-2027-fakultaeten.json');
 const DATASET = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
 const FACULTIES = DATASET.faculties || [];
 
-const TRANSITION_OVERRIDES = {
-  heidelberg: {
-    ws2728: 'AdH: nur TMSnat (max. 44 P.) · ZEQ-2: noch TMS (max. 90 P.)',
-    sose28: 'Kein Studienbeginn im SoSe',
-    ws2829: 'AdH & ZEQ-2: nur noch TMSnat',
-  },
-  'heidelberg-mannheim': {
-    ws2728: 'AdH: nur TMSnat (max. 44 P.) · ZEQ: noch TMS (max. 90 P.)',
-    sose28: 'Kein Studienbeginn im SoSe',
-    ws2829: 'AdH & ZEQ: nur noch TMSnat',
-  },
-  muenster: {
-    ws2728: 'TMS oder TMSnat (besseres Ergebnis zählt, 40 AdH / 90 ZEQ)',
-    sose28: 'TMS oder TMSnat (besseres Ergebnis zählt)',
-    ws2829: 'Nur noch TMSnat (höchstens 4 Folgesemester alt)',
-  },
-  goettingen: {
-    ws2728: 'TMS oder TMSnat (besseres Ergebnis zählt, 30 AdH-1 / 60 ZEQ)',
-    sose28: 'TMS oder TMSnat (besseres Ergebnis zählt)',
-    ws2829: 'Nur noch TMSnat',
-  },
-  freiburg: {
-    ws2728: 'TMS oder TMSnat (besseres Ergebnis zählt, Satzung 06.11.2026)',
-    sose28: 'Kein Studienbeginn im SoSe',
-    ws2829: 'Laut Fakultät nur noch TMSnat geplant',
-  },
-  'rwth-aachen': {
-    ws2728: '2-Jahres-Übergang angekündigt (TMS und TMSnat gleichwertig, bis 70 AdH-2)',
-    sose28: 'Kein Studienbeginn im SoSe',
-    ws2829: '2. Übergangsjahr (TMS noch gleichwertig)',
-  },
-  'charite-berlin': {
-    ws2728: 'Nur noch TMSnat (60 AdH / 50 ZEQ; klassischer TMS endet SoSe 2027)',
-    sose28: 'Nur noch TMSnat',
-    ws2829: 'Nur noch TMSnat',
-  },
-  saarland: {
-    ws2728: 'Laut Universität des Saarlandes nur noch TMSnat (bis 60 AdH-3 / 60 ZEQ)',
-    sose28: 'Kein Studienbeginn im SoSe',
-    ws2829: 'Nur noch TMSnat',
-  },
-  'hamburg-uke': {
-    ws2728: 'HAM-Nat beendet (Sept. 2026); Wechsel auf TMSnat zum WS 2027/28 geplant',
-    sose28: 'Kein Studienbeginn im SoSe',
-    ws2829: 'TMSnat geplant',
-  },
-  magdeburg: {
-    ws2728: 'Übergangsregelung: bisheriger HAM-Nat oder neuer TMSnat',
-    sose28: 'Kein Studienbeginn im SoSe',
-    ws2829: 'Nur noch TMSnat',
-  },
-};
+/** The rules come from the dataset (transitionRule* fields), so the server keeps no second list. */
+const transitionOf = (f) => ({
+  ws2728: f.transitionRuleWs2027De,
+  later: f.transitionRuleLaterDe,
+  category: f.transitionRuleCategory,
+  status: f.transitionRuleStatus,
+  checkedOn: f.transitionRuleCheckedOn,
+  sourceUrl: f.transitionRuleSourceUrl,
+});
 
 const TOOLS = [
   {
@@ -181,8 +138,7 @@ function evaluatePoints(abiGrade, tmsSw, hasAusbildung = false, hasDienst = fals
       adhModelPoints: bestAdh.total,
       zeqModelPoints: bestZeq.total,
       ws2728Transition:
-        TRANSITION_OVERRIDES[f.slug]?.ws2728 ||
-        '2027/28 statute pending (WiSe 2026/27 Hochschulstart baseline)',
+        f.transitionRuleWs2027De,
       calculatorUrl: `https://zukoai.de/adh-rechner?uni=${f.slug}`,
     };
   }).sort((a, b) => b.adhModelPoints - a.adhModelPoints);
@@ -199,15 +155,14 @@ function handleCallTool(name, args = {}) {
         bundesland: f.bundesland,
         adhMaxWrittenTestPoints: f.adhMaxWrittenTestPoints,
         zeqMaxWrittenTestPoints: f.zeqMaxWrittenTestPoints,
-        ws2728Transition:
-          TRANSITION_OVERRIDES[f.slug]?.ws2728 || f.statusBadgeDe,
+        ws2728Transition: f.transitionRuleWs2027De,
         profileUrl: `https://zukoai.de/uni/${f.slug}`,
       }),
     );
     return {
       citation: {
         source: 'ZukoAI Open Medical Admissions Dataset (CC-BY-4.0)',
-        doi: 'https://doi.org/10.5281/zenodo.25596880',
+        doi: 'https://doi.org/10.5281/zenodo.25652752',
         transitionMatrixUrl: 'https://zukoai.de/uebergangsregeln',
       },
       count: list.length,
@@ -231,14 +186,12 @@ function handleCallTool(name, args = {}) {
     }
     return {
       faculty: match,
-      transition2027_2028: TRANSITION_OVERRIDES[match.slug] || {
-        ws2728: 'Awaiting 2027/28 faculty statute (WiSe 2026/27 Hochschulstart baseline)',
-      },
+      transition2027_2028: transitionOf(match),
       links: {
         profileUrl: `https://zukoai.de/uni/${match.slug}`,
         calculatorUrl: `https://zukoai.de/adh-rechner?uni=${match.slug}`,
         herbstTmsCheckUrl: 'https://zukoai.de/tms-ergebnis-check',
-        zenodoDoiUrl: 'https://doi.org/10.5281/zenodo.25596880',
+        zenodoDoiUrl: 'https://doi.org/10.5281/zenodo.25652752',
       },
     };
   }
@@ -257,7 +210,7 @@ function handleCallTool(name, args = {}) {
       },
       interactiveWebCalculator: 'https://zukoai.de/adh-rechner',
       herbstTmsDecisionEngine: 'https://zukoai.de/tms-ergebnis-check',
-      doi: 'https://doi.org/10.5281/zenodo.25596880',
+      doi: 'https://doi.org/10.5281/zenodo.25652752',
       top15ByAdhModelPoints: evaluated.slice(0, 15),
       totalFacultiesEvaluated: evaluated.length,
     };
@@ -285,7 +238,7 @@ function handleRpcRequest(req) {
         capabilities: { tools: {} },
         serverInfo: {
           name: 'zukoai-tmsnat-adh-mcp',
-          version: '1.0.0',
+          version: '1.1.0',
         },
       },
     });
